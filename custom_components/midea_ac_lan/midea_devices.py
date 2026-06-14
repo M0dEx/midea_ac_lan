@@ -378,6 +378,12 @@ MIDEA_DEVICES: dict[int, dict[str, dict[str, Any] | str]] = {
                 "name": "Fresh Air",
                 "icon": "mdi:fan",
             },
+            ACAttributes.anion: {
+                "type": Platform.SWITCH,
+                "translation_key": "anion",
+                "name": "Anion",
+                "icon": "mdi:vanish",
+            },
             ACAttributes.aux_heating: {
                 "type": Platform.SWITCH,
                 "translation_key": "aux_heating",
@@ -456,6 +462,11 @@ MIDEA_DEVICES: dict[int, dict[str, dict[str, Any] | str]] = {
                 "name": "Screen Display Alternate",
                 "icon": "mdi:television-ambient-light",
             },
+            ACAttributes.self_clean: {
+                "type": Platform.BUTTON,
+                "name": "Self Clean",
+                "icon": "mdi:auto-fix",
+            },
             ACAttributes.sleep_mode: {
                 "type": Platform.SWITCH,
                 "translation_key": "sleep_mode",
@@ -502,6 +513,12 @@ MIDEA_DEVICES: dict[int, dict[str, dict[str, Any] | str]] = {
                 "device_class": SensorDeviceClass.TEMPERATURE,
                 "unit": UnitOfTemperature.CELSIUS,
                 "state_class": SensorStateClass.MEASUREMENT,
+            },
+            ACAttributes.error_code: {
+                "type": Platform.SENSOR,
+                "translation_key": "error_code",
+                "name": "Error Code",
+                "icon": "mdi:alert-box",
             },
             ACAttributes.outdoor_temperature: {
                 "type": Platform.SENSOR,

@@ -61,7 +61,10 @@ Known settings:
 | sensor.{DEVICEID}\_total_energy_consumption   | sensor        | Total Energy Consumption   |
 | sensor.{DEVICEID}\_current_energy_consumption | sensor        | Current Energy Consumption |
 | sensor.{DEVICEID}\_realtime_power             | sensor        | Realtime Power             |
+| sensor.{DEVICEID}\_error_code                 | sensor        | Error Code                 |
 | fan.{DEVICEID}\_fresh_air                     | fan           | Fresh Air Fan              |
+| button.{DEVICEID}\_self_clean                 | button        | Self Clean                 |
+| switch.{DEVICEID}\_anion                      | switch        | Anion                      |
 | switch.{DEVICEID}\_aux_heating                | switch        | Aux Heating                |
 | switch.{DEVICEID}\_boost_mode                 | switch        | Boost Mode                 |
 | switch.{DEVICEID}\_breezeless                 | switch        | Breezeless                 |
@@ -96,7 +99,7 @@ Set the attribute of appliance. Service data:
 | Name      | Description                                                                                                                                                                                                                                                              |
 | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | device_id | The Appliance code (Device ID) of appliance                                                                                                                                                                                                                              |
-| attribute | "aux_heating"<br/>"breezeless"<br/>"comfort_mode"<br/>"dry"<br/>"eco_mode"<br/>"indirect_wind"<br/>"natural_wind"<br/>"prompt_tone"<br/>"power"<br/>"screen_display"<br/>"screen_display_2"<br/>"smart_eye"<br/>"swing_horizontal"<br/>"swing_vertical"<br/>"turbo_mode" |
+| attribute | "anion"<br/>"aux_heating"<br/>"breezeless"<br/>"comfort_mode"<br/>"dry"<br/>"eco_mode"<br/>"indirect_wind"<br/>"natural_wind"<br/>"prompt_tone"<br/>"power"<br/>"screen_display"<br/>"screen_display_2"<br/>"smart_eye"<br/>"swing_horizontal"<br/>"swing_vertical"<br/>"turbo_mode" |
 | value     | true or false                                                                                                                                                                                                                                                            |
 
 | Name      | Description                                 |

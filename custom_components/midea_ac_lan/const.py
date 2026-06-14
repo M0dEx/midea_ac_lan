@@ -23,6 +23,7 @@ EXTRA_CONTROL = [
     Platform.FAN,
     Platform.HUMIDIFIER,
     Platform.LIGHT,
+    Platform.BUTTON,
     *EXTRA_SWITCH,
 ]
 ALL_PLATFORM = EXTRA_SENSOR + EXTRA_CONTROL
